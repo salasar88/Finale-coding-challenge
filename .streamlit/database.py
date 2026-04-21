@@ -1,6 +1,10 @@
 from trino.dbapi import connect
-from trino.auth import OAuth2Authentication
+from trino.auth import OAuth2Authentication, JWTAuthentication
 import streamlit as st
+import requests
+import os
+os.environ['REQUESTS_CA_BUNDLE'] = r"C:\Users\salvatore.digiorno\Downloads\.secrets\full_chain.pem"
+os.environ['CURL_CA_BUNDLE'] = r"C:\Users\salvatore.digiorno\Downloads\.secrets\full_chain.pem"
 
 
 @st.cache_resource
@@ -35,3 +39,7 @@ def get_trino_connection2():
     )
 
     return conn
+
+
+
+# docker run -v ~/.secrets/LepidaRootCA.crt:/usr/local/share/ca-certificates/LepidaRootCA.crt:ro -p 8501:8501 trino-dashboard

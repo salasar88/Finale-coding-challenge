@@ -1,0 +1,8 @@
+streamlit
+trino
+pandas
+plotly
+urllib3
+folium
+streamlit_folium
+streamlit_option_menu

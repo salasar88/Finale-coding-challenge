@@ -9,9 +9,8 @@ from PIL import Image
 
 
 
-
-
 st.set_page_config(page_title="Big Data!!!", page_icon=":bar_chart:", layout="wide")
+
 
 st.header("Big Data")
 st.markdown(
@@ -72,7 +71,7 @@ st.markdown(
 
 st.markdown("""
 Lepida coordina Enti e stakeholder interessati alla valorizzazione dei Big Data per le soluzioni in Analytics per la PA, interfacciandosi con i player di mercato in modo sinergico, sfruttando le capacità infrastrutturali regionali, la rete in Banda Ultra Larga e i quattro DataCenter nativamente interconnessi con la Rete Lepida, in grado di offrire nella massima sicurezza soluzioni e servizi di nuova generazione, con potenti capacità di calcolo e storage all flash array.
-È in corso la sperimentazione in ambito di analisi dei dati pseudonimizzati provenienti dal DHCP di Emilia Romagna WiFi, che vanta oggi l'utilizzo da parte di oltre 4.4 milioni di utenti unici anno, oltre che nei settori della sanità, dell’ambiente, dell’energia, della produzione, dei trasporti, della ricerca scientifica e della smart-city, con attenzione alle normative e alla privacy.""")
+È in corso la sperimentazione in ambito di analisi dei dati pseudonimizzati provenienti dal DHCP di Emilia Romagna WiFi, che vanta oggi l'utilizzo da parte di oltre 6 milioni di utenti unici anno, oltre che nei settori della sanità, dell’ambiente, dell’energia, della produzione, dei trasporti, della ricerca scientifica e della smart-city, con attenzione alle normative e alla privacy.""")
 st.markdown("""
 Il modello Big Data di Lepida
 Nel rispetto della LR 7/2019 in materia di Big Data, Lepida ha messo a punto un modello che cambia il paradigma di fruizione ed elaborazione dei dati presenti all’interno del dominio di Lepida. Il modello prevede che non sia il dato ad andare dall'algoritmo, ma che sia l'algoritmo ad andare dal dato. Ciò significa che i dati vengono elaborati all’interno del dominio Lepida e, ad elaborazione conclusa, è possibile esportare al di fuori del dominio Lepida solo l’output dell’elaborazione, che contiene dati opportunamente processati e aggregati. 
